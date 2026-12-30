@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-stack+developer+%C2%B7+Zambia+%F0%9F%87%BF%F0%9F%87%B2;Web+%C2%B7+Mobile+%C2%B7+APIs+%C2%B7+Automation;I+don't+do+demos.+I+ship+to+production." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-stack+developer;Web+%C2%B7+Mobile+%C2%B7+APIs+%C2%B7+Automation;I+don't+do+demos.+I+ship+to+production." alt="Typing SVG" />
 
 <p>
 I build and ship full-stack products: web apps, mobile apps, APIs and automation.<br/>
@@ -38,10 +38,10 @@ CSS          █░░░░░░░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=emnextech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=emnextech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&custom_title=GitHub+Stats" alt="GitHub stats" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=emnextech&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=emnextech&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=emnextech&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution+Activity" width="100%" alt="Contribution activity"/>
 
 </div>
 
